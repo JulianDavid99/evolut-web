@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Evolut</title>
+</head>
+<body>
+    <h1>Proyecto Evolut publicado en Internet</h1>
+    <p>Prueba de despliegue realizada correctamente.</p>
+</body>
+</html>
